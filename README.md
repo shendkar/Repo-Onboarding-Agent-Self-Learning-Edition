@@ -3,10 +3,6 @@
 > A Git-native AI agent that generates ONBOARDING.md for any repo —
 > and gets smarter every time it runs.
 
-Built for the **GitAgent Hackathon by Lyzr** using the GitAgent standard,
-GitClaw runtime, and **Groq (llama-3.3-70b-versatile)**.
-
----
 
 ## 💡 What Makes This Different
 
