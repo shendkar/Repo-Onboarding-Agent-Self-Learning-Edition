@@ -1,0 +1,11 @@
+name: write-file
+description: "Writes content to a file in the repository"
+type: bash
+command: "write_file"
+parameters:
+  path:
+    type: string
+    description: "File path relative to repo root"
+  content:
+    type: string
+    description: "Full file content to write"

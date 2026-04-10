@@ -1,0 +1,8 @@
+name: read-files
+description: "Reads content of files in the repository"
+type: bash
+command: "cat"
+parameters:
+  path:
+    type: string
+    description: "File paths to read"

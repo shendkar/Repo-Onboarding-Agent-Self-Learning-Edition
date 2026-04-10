@@ -1,0 +1,26 @@
+spec_version: "0.1.0"
+name: repo-onboarding-agent
+version: 2.0.0
+description: "A self-learning Git-native agent that generates and continuously improves ONBOARDING.md — getting smarter with every run"
+model:
+  preferred: groq:llama-3.3-70b-versatile
+  fallback: groq:mixtral-8x7b-32768
+tools:
+  - cli
+  - read
+  - write
+  - memory
+skills:
+  - scan-repo
+  - analyze-commits
+  - diff-awareness
+  - generate-guide
+  - suggest-tasks
+  - update-memory
+tags:
+  - hackathon
+  - developer-tools
+  - git-native
+  - onboarding
+  - self-learning
+  - groq

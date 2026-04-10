@@ -1,0 +1,8 @@
+name: git-log
+description: "Retrieves git history logs"
+type: bash
+command: "git log"
+parameters:
+  args:
+    type: string
+    description: "Arguments to pass to git log"
